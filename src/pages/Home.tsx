@@ -40,6 +40,7 @@ export default function Home({ onNavigate }: Props) {
   return (
     <div className="flex flex-col items-center justify-start flex-1 overflow-y-auto px-8 py-12 gap-6">
       <div className="w-full max-w-lg text-center">
+        <p className="text-muted text-sm mb-1">Bienvenue sur</p>
         <h1 className="text-2xl font-semibold mb-1">Deezer to MP3</h1>
         <p className="text-muted text-sm">Télécharge une playlist Deezer en MP3</p>
       </div>
